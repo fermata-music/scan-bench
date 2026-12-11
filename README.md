@@ -58,12 +58,15 @@ fermata-skills.
   scan comes from; please keep that credit when you pass a scan on. If you
   hold rights in a file here and think it should not be, open an issue and it
   will be taken down.
-- **The answer keys.** Fifteen are from the
-  [OpenScore Lieder Corpus](https://github.com/OpenScore/Lieder) (CC0), taken
-  unchanged from the [When in Rome](https://github.com/MarkGotham/When-in-Rome)
-  repository at commit `1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35`. *Voi che
-  sapete*'s was written out for this set from its scan, bar by bar, and is
-  CC0 too.
+- **The answer keys.** Fifteen are transcriptions of the
+  [OpenScore Lieder Corpus](https://github.com/OpenScore/Lieder) (CC0).
+  Fourteen are byte for byte the files of the
+  [When in Rome](https://github.com/MarkGotham/When-in-Rome) repository at
+  commit `1c61fe41b8c2910296d7d2bcbf6476c7c1f2fe35`
+  (`Corpus/OpenScore-LiederCorpus/.../score.mxl`); *Sleep on, and dream of
+  me* is the corpus's file from another revision, its rights statement
+  "OpenScore (CC0)". *Voi che sapete*'s was written out for this set from
+  its scan, bar by bar, and is CC0 too.
 - **Everything else here** (this file, the layout) is CC0 1.0: see `LICENSE`.
 
 ## Known differences between a key and its print
