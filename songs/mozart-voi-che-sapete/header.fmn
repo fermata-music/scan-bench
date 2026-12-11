@@ -1,0 +1,23 @@
+# Voi che sapete (Le nozze di Figaro, K. 492, Act II, No. 11, Canzona),
+# written out bar by bar from the Breitkopf & Härtel vocal score, piano
+# reduction by Paul Klengel (see SOURCE.md). Italian words only.
+# Systems as the source sets them; the instruments' cue names as printed.
+
+title: Voi che sapete
+subtitle: Canzona (Cherubino) · Le nozze di Figaro, Act II, No. 11
+work: Le nozze di Figaro, K. 492
+number: 11
+composer: Wolfgang Amadeus Mozart
+lyricist: Lorenzo Da Ponte
+source: Breitkopf & Härtel vocal score, Edition Breitkopf 1716, plate 29136 (Leipzig, ca. 1900), piano reduction by Paul Klengel; pp. 103-106; IMSLP #846696
+rights: This transcription: CC0 1.0. Music and words in the public domain.
+transcriber: Claude (Fermata)
+transcribed: 2026-11-22
+
+part V "Cherubino" voice lang=it sound=voice.mezzo-soprano
+part P "Piano" piano
+
+key -2 major
+time 2/4
+tempo "Andante con moto" 4=66
+
