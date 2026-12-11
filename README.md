@@ -48,11 +48,11 @@ fermata-skills.
 
 ## Rights
 
-- **The music and words.** Every edition was published before 1931 and every
-  composer, poet, arranger and editor died more than 70 years ago, so the
-  printed pages are in the public domain in the United States, the European
-  Union and the United Kingdom. Each file is tagged Public Domain on IMSLP
-  (checked 2026-12-10).
+- **The music and words.** Every edition was published before 1931, so the
+  printed pages are in the public domain in the United States, where this
+  repository is published. Each file is tagged Public Domain on IMSLP
+  (checked 2026-12-10), whose pages give the status elsewhere. Outside the
+  United States, check your own country's term before you reuse a scan.
 - **The scans.** A faithful scan of a public-domain page adds no copyright of
   its own in the United States. The table names the library or uploader each
   scan comes from; please keep that credit when you pass a scan on. If you
